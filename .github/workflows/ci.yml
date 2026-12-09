@@ -3,6 +3,8 @@ name: CI
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '.github/HEARTBEAT.md' # heartbeat commits shouldn't trigger 4-10 CI runs/day
   pull_request:
 
 jobs:
