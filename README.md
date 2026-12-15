@@ -1,15 +1,15 @@
 # GIFT CFO Intelligence Hub
 
-A single operating system for a consulting venture targeting **GIFT City / IFSC** and **NRI-driven** financial-services opportunities — research, product validation, content and sales in one place.
+A single operating system for a consulting venture targeting **GIFT City / IFSC** and **NRI-driven** financial-services opportunities — research, product validation, content and sales in one place.    
 
 ## ✨ Features
 
 | Module | What it does |
-| --- | --- |
+| --- | --- | 
 | 📊 **Dashboard** | Pipeline health, task list, key metrics at a glance |
 | 🔍 **Company Research** | Structured research notes on GIFT City, IFSC, IFSCA, FinTech, banking & capital markets with sources and review statuses |
 | 🏁 **Competitor Research** | Competitor profiles, positioning and monitoring |
-| 🌍 **Global NRI Research** | Prospect intelligence across UAE, Saudi, Qatar, Singapore, UK, US and more |
+| 🌍 **Global NRI Research** | Prospect intelligence across UAE, Saudi, Qatar, Singapore, UK, US and more | 
 | 💡 **Product Ideas** | Idea → research → validation → prioritized backlog |
 | 🧪 **MVP Lab** | MVP status, feature checklists and iteration tracking |
 | ✍️ **Content Studio** | Content pillars, pipelines (Idea → Published → Analytics) and formats |
@@ -20,7 +20,7 @@ A single operating system for a consulting venture targeting **GIFT City / IFSC*
 | 🔐 **Roles & Auth** | Admin / Researcher / Editor / Viewer roles with protected routes |
 
 ## 🛠 Tech Stack
-
+ 
 - **React 19** + **Vite 8** (Oxlint)
 - **React Router v7** for routing
 - **Dexie (IndexedDB)** for local persistence with seeded demo data
@@ -30,18 +30,18 @@ A single operating system for a consulting venture targeting **GIFT City / IFSC*
 - **Fuse.js** for fuzzy search
 
 ## 🚀 Getting Started
-
+ 
 ```bash
 npm install
 npm run dev      # start dev server
 npm run build    # production build
 npm run lint     # run oxlint
 npm run preview  # preview production build
-```
+``` 
 
 Open the printed local URL and sign in with the demo credentials shown on the login screen (any password works).
 
-## 📁 Project Structure
+## 📁 Project Structure 
 
 ```
 src/
@@ -56,13 +56,14 @@ src/
 └── index.css         # Design system & component styles
 ```
 
-## 👥 Roles
+## 👥 Roles                                        
 
 - **Admin** — full access
 - **Researcher** — research & product modules
-- **Editor** — content studio
-- **Viewer** — read-only
+- **Editor** — content studio 
+- **Viewer** — read-only 
 
-## 📄 License
-
+## 📄 License 
+ 
 Private project — all rights reserved.
+ 
