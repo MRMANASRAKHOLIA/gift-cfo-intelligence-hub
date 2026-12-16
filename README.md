@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./docs/assets/hero.svg" alt="GIFT CFO Intelligence Hub" width="100%" />
+</div>
+
 # GIFT CFO Intelligence Hub
 
 A single operating system for a consulting venture targeting **GIFT City / IFSC** and **NRI-driven** financial-services opportunities — research, product validation, content and sales in one place.    
