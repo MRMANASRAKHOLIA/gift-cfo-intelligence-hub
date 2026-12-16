@@ -7,6 +7,10 @@
 <div align="center">
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-gift--cfo--intelligence--hub.surge.sh-f59e0b?style=for-the-badge)](https://gift-cfo-intelligence-hub.surge.sh)
+[![GitHub Stars](https://img.shields.io/github/stars/MRMANASRAKHOLIA/gift-cfo-intelligence-hub?style=flat&color=f59e0b)](https://github.com/MRMANASRAKHOLIA/gift-cfo-intelligence-hub/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/MRMANASRAKHOLIA/gift-cfo-intelligence-hub?color=38bdf8)](https://github.com/MRMANASRAKHOLIA/gift-cfo-intelligence-hub/commits/main)
+[![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev/)
 
 **Live App:** [https://gift-cfo-intelligence-hub.surge.sh](https://gift-cfo-intelligence-hub.surge.sh)
 
@@ -55,7 +59,8 @@ npm run preview  # preview production build
 
 Open the printed local URL and sign in with the demo credentials shown on the login screen (any password works).
 
-## 📁 Project Structure 
+<details>
+<summary><b>📁 Project Structure</b></summary>
 
 ```
 src/
@@ -70,6 +75,8 @@ src/
 └── index.css         # Design system & component styles
 ```
 
+</details>
+
 ## 👥 Roles                                        
 
 - **Admin** — full access
@@ -80,4 +87,14 @@ src/
 ## 📄 License 
  
 Private project — all rights reserved.
+
+---
+
+## Star History
+
+<div align="center">
+  <a href="https://star-history.com/#MRMANASRAKHOLIA/gift-cfo-intelligence-hub&Date">
+    <img src="https://api.star-history.com/svg?repos=MRMANASRAKHOLIA/gift-cfo-intelligence-hub&type=Date" alt="Star History Chart" width="100%" />
+  </a>
+</div>
  
