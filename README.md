@@ -2,6 +2,16 @@
   <img src="./docs/assets/hero.svg" alt="GIFT CFO Intelligence Hub" width="100%" />
 </div>
 
+<br />
+
+<div align="center">
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-gift--cfo--intelligence--hub.surge.sh-f59e0b?style=for-the-badge)](https://gift-cfo-intelligence-hub.surge.sh)
+
+**Live App:** [https://gift-cfo-intelligence-hub.surge.sh](https://gift-cfo-intelligence-hub.surge.sh)
+
+</div>
+
 # GIFT CFO Intelligence Hub
 
 A single operating system for a consulting venture targeting **GIFT City / IFSC** and **NRI-driven** financial-services opportunities — research, product validation, content and sales in one place.    
